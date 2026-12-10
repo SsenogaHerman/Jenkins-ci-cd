@@ -1,0 +1,56 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.example</groupId>
+  <artifactId>Hello-world</artifactId>
+  <packaging>war</packaging>
+  <version>1.0-SNAPSHOT</version>
+  <name>Hello-world Maven Webapp</name>
+  <url>http://maven.apache.org</url>
+  <dependencies>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>3.8.1</version>
+      <scope>test</scope>
+    </dependency>
+
+      <!-- Source: https://mvnrepository.com/artifact/jakarta.faces/jakarta.faces-api -->
+      <dependency>
+          <groupId>jakarta.faces</groupId>
+          <artifactId>jakarta.faces-api</artifactId>
+          <version>4.1.2</version>
+      </dependency>
+
+      <!-- Source: https://mvnrepository.com/artifact/org.glassfish/jakarta.faces -->
+      <dependency>
+          <groupId>org.glassfish</groupId>
+          <artifactId>jakarta.faces</artifactId>
+          <version>4.1.20</version>
+      </dependency>
+
+      <!-- Source: https://mvnrepository.com/artifact/org.primefaces/primefaces -->
+      <dependency>
+          <groupId>org.primefaces</groupId>
+          <artifactId>primefaces</artifactId>
+          <version>16.0.4</version>
+      </dependency>
+
+      <!-- Required by Jakarta Faces 4.1 when running on a Servlet container such as Tomcat 11. -->
+      <dependency>
+          <groupId>jakarta.enterprise</groupId>
+          <artifactId>jakarta.enterprise.cdi-el-api</artifactId>
+          <version>4.1.0</version>
+      </dependency>
+
+      <!-- CDI implementation required when running Faces on standalone Tomcat. -->
+      <dependency>
+          <groupId>org.jboss.weld.servlet</groupId>
+          <artifactId>weld-servlet-core</artifactId>
+          <version>6.0.2.Final</version>
+      </dependency>
+  </dependencies>
+  <build>
+    <finalName>Hello-world</finalName>
+  </build>
+</project>

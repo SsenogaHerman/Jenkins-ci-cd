@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:p="http://primefaces.org/ui">
+<h:head>
+    <title>Hello World | Jenkins CI/CD Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #f4f7fb;
+            font-family: Arial, sans-serif;
+            color: #1f2937;
+        }
+        .card {
+            width: min(90%, 620px);
+            text-align: center;
+            padding: 3rem 2rem;
+            border-radius: 16px;
+            background: #ffffff;
+            box-shadow: 0 10px 30px rgba(31, 41, 55, 0.12);
+        }
+        .card h1 { margin: 1rem 0 0.5rem; color: #2563eb; }
+        .card p { margin: 0.75rem 0; line-height: 1.6; }
+        .tagline { color: #64748b; }
+    </style>
+</h:head>
+<h:body>
+    <main>
+      <p:panel styleClass="card">
+        <span class="pi pi-check-circle" style="font-size: 3rem; color: #16a34a"></span>
+        <h1>Hello, World!</h1>
+        <p>Welcome to this JSF and PrimeFaces demo.</p>
+        <p class="tagline">
+            This project demonstrates Jenkins CI/CD automation and Trivy security scanning.
+        </p>
+      </p:panel>
+    </main>
+</h:body>
+</html>
